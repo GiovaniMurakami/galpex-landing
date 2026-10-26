@@ -71,32 +71,21 @@ p {
   align-items: center;
   line-height: 1;
   color: var(--navy);
-  --x-ink: var(--navy);
 }
 
 .logo--dark {
   color: var(--white);
-  --x-ink: var(--white);
 }
 
-.logo__word {
-  display: inline-flex;
-  align-items: baseline;
-  font-size: var(--logo-size);
-  font-weight: 700;
-  letter-spacing: -0.035em;
-}
-
-.logo__x {
-  height: 0.86em;
+.logo__svg {
+  height: calc(var(--logo-size) * 1.085);
   width: auto;
-  margin-left: 0.01em;
-  flex-shrink: 0;
 }
 
 .logo__tag {
-  margin-top: 0.55em;
-  font-size: calc(var(--logo-size) * 0.17);
+  margin-top: calc(var(--logo-size) * 0.16);
+  padding-left: 0.2em;
+  font-size: calc(var(--logo-size) * 0.165);
   font-weight: 600;
   letter-spacing: 0.2em;
   text-transform: uppercase;
